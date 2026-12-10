@@ -1,0 +1,250 @@
+[
+    {
+        "fullname": "Ali Karimov",
+        "age": 28,
+        "number": "998900000001",
+        "email": "ali@example.com",
+        "gender": "Male",
+        "department": "IT"
+    },
+    {
+        "fullname": "Malika Rahimova",
+        "age": 25,
+        "number": "998900000002",
+        "email": "malika@example.com",
+        "gender": "Female",
+        "department": "Accounting"
+    },
+    {
+        "fullname": "Jasur Ahmedov",
+        "age": 34,
+        "number": "998900000003",
+        "email": "jasur@example.com",
+        "gender": "Male",
+        "department": "Finance"
+    },
+    {
+        "fullname": "Dilnoza Salimova",
+        "age": 29,
+        "number": "998900000004",
+        "email": "dilnoza@example.com",
+        "gender": "Female",
+        "department": "Human Resources"
+    },
+    {
+        "fullname": "Sardor Usmonov",
+        "age": 31,
+        "number": "998900000005",
+        "email": "sardor@example.com",
+        "gender": "Male",
+        "department": "Security"
+    },
+    {
+        "fullname": "Madina Ergasheva",
+        "age": 27,
+        "number": "998900000006",
+        "email": "madina@example.com",
+        "gender": "Female",
+        "department": "Marketing"
+    },
+    {
+        "fullname": "Aziz Rasulov",
+        "age": 42,
+        "number": "998900000007",
+        "email": "aziz@example.com",
+        "gender": "Male",
+        "department": "Legal Affairs"
+    },
+    {
+        "fullname": "Shahnoza Qodirova",
+        "age": 33,
+        "number": "998900000008",
+        "email": "shahnoza@example.com",
+        "gender": "Female",
+        "department": "Academic Affairs"
+    },
+    {
+        "fullname": "Bobur Tursunov",
+        "age": 36,
+        "number": "998900000009",
+        "email": "bobur@example.com",
+        "gender": "Male",
+        "department": "Research"
+    },
+    {
+        "fullname": "Zarina Ismoilova",
+        "age": 26,
+        "number": "998900000010",
+        "email": "zarina@example.com",
+        "gender": "Female",
+        "department": "International Relations"
+    },
+    {
+        "fullname": "Jahongir Qahramonov",
+        "age": "19",
+        "number": "998123474112",
+        "email": "jahongir@gmail.com",
+        "gender": "Male",
+        "department": "IT"
+    },
+    {
+        "fullname": "Abdulloh Sobirov",
+        "age": 24,
+        "number": "998900000011",
+        "email": "abdulloh@example.com",
+        "gender": "Male",
+        "department": "IT"
+    },
+    {
+        "fullname": "Sevara Alimova",
+        "age": 27,
+        "number": "998900000012",
+        "email": "sevara@example.com",
+        "gender": "Female",
+        "department": "Accounting"
+    },
+    {
+        "fullname": "Muhammad Yusufov",
+        "age": 32,
+        "number": "998900000013",
+        "email": "muhammad@example.com",
+        "gender": "Male",
+        "department": "Finance"
+    },
+    {
+        "fullname": "Aziza Normatova",
+        "age": 23,
+        "number": "998900000014",
+        "email": "aziza@example.com",
+        "gender": "Female",
+        "department": "Marketing"
+    },
+    {
+        "fullname": "Bekzod Hamidov",
+        "age": 35,
+        "number": "998900000015",
+        "email": "bekzod@example.com",
+        "gender": "Male",
+        "department": "Security"
+    },
+    {
+        "fullname": "Nilufar Olimova",
+        "age": 29,
+        "number": "998900000016",
+        "email": "nilufar@example.com",
+        "gender": "Female",
+        "department": "Human Resources"
+    },
+    {
+        "fullname": "Diyorbek Hasanov",
+        "age": 21,
+        "number": "998900000017",
+        "email": "diyorbek@example.com",
+        "gender": "Male",
+        "department": "IT"
+    },
+    {
+        "fullname": "Zuhra Murodova",
+        "age": 38,
+        "number": "998900000018",
+        "email": "zuhra@example.com",
+        "gender": "Female",
+        "department": "Academic Affairs"
+    },
+    {
+        "fullname": "Akmal Sodiqov",
+        "age": 41,
+        "number": "998900000019",
+        "email": "akmal@example.com",
+        "gender": "Male",
+        "department": "Legal Affairs"
+    },
+    {
+        "fullname": "Gulnoza Abduvaliyeva",
+        "age": 26,
+        "number": "998900000020",
+        "email": "gulnoza@example.com",
+        "gender": "Female",
+        "department": "Admissions"
+    },
+    {
+        "fullname": "Asadbek Rustamov",
+        "age": 22,
+        "number": "998900000021",
+        "email": "asadbek@example.com",
+        "gender": "Male",
+        "department": "IT"
+    },
+    {
+        "fullname": "Munisa Shukurova",
+        "age": 31,
+        "number": "998900000022",
+        "email": "munisa@example.com",
+        "gender": "Female",
+        "department": "International Relations"
+    },
+    {
+        "fullname": "Shaxzod Abdurahmonov",
+        "age": 34,
+        "number": "998900000023",
+        "email": "shaxzod@example.com",
+        "gender": "Male",
+        "department": "Research"
+    },
+    {
+        "fullname": "Mohinur Nazarova",
+        "age": 25,
+        "number": "998900000024",
+        "email": "mohinur@example.com",
+        "gender": "Female",
+        "department": "Student Affairs"
+    },
+    {
+        "fullname": "Temurbek Xolmatov",
+        "age": 37,
+        "number": "998900000025",
+        "email": "temurbek@example.com",
+        "gender": "Male",
+        "department": "Procurement"
+    },
+    {
+        "fullname": "Rayhona Aminova",
+        "age": 28,
+        "number": "998900000026",
+        "email": "rayhona@example.com",
+        "gender": "Female",
+        "department": "Quality Assurance"
+    },
+    {
+        "fullname": "Islom Mirzayev",
+        "age": 30,
+        "number": "998900000027",
+        "email": "islom@example.com",
+        "gender": "Male",
+        "department": "Finance"
+    },
+    {
+        "fullname": "Muslima Jo'rayeva",
+        "age": 24,
+        "number": "998900000028",
+        "email": "muslima@example.com",
+        "gender": "Female",
+        "department": "Accounting"
+    },
+    {
+        "fullname": "Oybek Qosimov",
+        "age": 43,
+        "number": "998900000029",
+        "email": "oybek@example.com",
+        "gender": "Male",
+        "department": "Security"
+    },
+    {
+        "fullname": "Maftuna Hakimova",
+        "age": 22,
+        "number": "998900000030",
+        "email": "maftuna@example.com",
+        "gender": "Female",
+        "department": "IT"
+    }
+]
